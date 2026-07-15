@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>قدّر السعر — House Price Predictor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script src="/assets/js/theme.js"></script>
+<script src="/assets/js/i18n.js"></script>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container">
+    <a href="/" class="brand">House Price Predictor</a>
+    <ul class="nav-links">
+      <li><a href="/" data-i18n="nav.home">الرئيسية</a></li>
+      <li><a href="/estimate" class="active" data-i18n="nav.predict">قدّر السعر</a></li>
+      <li><a href="/about" data-i18n="nav.about">عن المشروع</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="lang-btn" id="lang-toggle-btn" type="button" aria-label="Switch language">EN</button>
+      <button class="icon-btn" id="theme-toggle-btn" type="button" aria-label="Toggle dark mode">🌙</button>
+      <a href="/estimate" class="btn btn-primary" data-i18n="nav.cta">ابدأ التقدير</a>
+    </div>
+  </div>
+</nav>
+
+<section class="section" style="padding-top:24px;">
+  <div class="container predict-wrap">
+
+    <div class="form-card reveal">
+      <h2><span data-i18n="predict.title">🏠 تفاصيل الشقة</span></h2>
+
+      <div class="error-box" id="error-box"></div>
+
+      <form id="predict-form">
+        <div class="field-grid">
+          <div class="field">
+            <label for="total_sqft" data-i18n="predict.field.sqft">المساحة الإجمالية (قدم²)</label>
+            <input type="number" id="total_sqft" name="total_sqft" min="100" step="1" placeholder="1200" required>
+          </div>
+          <div class="field">
+            <label for="location" data-i18n="predict.field.location">المنطقة</label>
+            <select id="location" name="location" required>
+              <option value="" data-i18n="predict.field.location_default">اختر المنطقة...</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="bhk" data-i18n="predict.field.bhk">عدد الغرف (BHK)</label>
+            <select id="bhk" name="bhk" required></select>
+          </div>
+          <div class="field">
+            <label for="bath" data-i18n="predict.field.bath">عدد الحمامات</label>
+            <select id="bath" name="bath" required></select>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block" id="submit-btn" data-i18n="predict.submit">
+          احسب السعر المتوقع ↗
+        </button>
+      </form>
+    </div>
+
+    <div class="result-card reveal" id="result-card">
+      <div id="result-empty" class="result-empty" data-i18n="predict.result.empty">
+        دخّل تفاصيل الشقة وهيظهر التقدير هنا.
+      </div>
+      <div id="result-content" style="display:none;">
+        <div class="result-check">✓</div>
+        <div class="result-eyebrow" data-i18n="predict.result.eyebrow">السعر المتوقع</div>
+        <div class="result-price" id="result-price">—</div>
+        <span class="result-pill" id="result-pill" data-i18n="predict.result.pill_default">مبني على بيانات سوق تاريخية</span>
+        <div class="result-stats">
+          <div>
+            <div class="stat-label" data-i18n="predict.result.stat_full">السعر الكامل</div>
+            <div class="stat-value" id="result-inr">—</div>
+          </div>
+          <div>
+            <div class="stat-label" data-i18n="predict.result.stat_persqft">السعر / قدم²</div>
+            <div class="stat-value" id="result-persqft">—</div>
+          </div>
+          <div>
+            <div class="stat-label" data-i18n="predict.result.stat_location">المنطقة</div>
+            <div class="stat-value" id="result-location">—</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p class="muted" style="text-align:center; font-size:0.82rem; margin-top:20px;" data-i18n="predict.disclaimer">
+      التقدير مبني على موديل Linear Regression مدرب على بيانات تاريخية، وممكن يختلف عن سعر السوق الفعلي.
+      استخدمه كنقطة بداية للتفاوض مش كتقييم رسمي.
+    </p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom" data-i18n="footer.bottom">
+      © 2026 House Price Predictor — أداة تقديرية تعليمية، مش بديل عن تقييم عقاري رسمي.
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/js/scroll-reveal.js"></script>
+<script src="/assets/js/predict.js"></script>
+</body>
+</html>

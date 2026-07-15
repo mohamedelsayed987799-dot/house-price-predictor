@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>House Price Predictor — توقع سعر شقتك في بنغالورو</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script src="/assets/js/theme.js"></script>
+<script src="/assets/js/i18n.js"></script>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container">
+    <a href="/" class="brand">House Price Predictor</a>
+    <ul class="nav-links">
+      <li><a href="/" class="active" data-i18n="nav.home">الرئيسية</a></li>
+      <li><a href="/estimate" data-i18n="nav.predict">قدّر السعر</a></li>
+      <li><a href="/about" data-i18n="nav.about">عن المشروع</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="lang-btn" id="lang-toggle-btn" type="button" aria-label="Switch language">EN</button>
+      <button class="icon-btn" id="theme-toggle-btn" type="button" aria-label="Toggle dark mode">🌙</button>
+      <a href="/estimate" class="btn btn-primary" data-i18n="nav.cta">ابدأ التقدير</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow" data-i18n="home.eyebrow">⚡ تقدير أسعار مبني على بيانات حقيقية</span>
+      <h1 data-i18n="home.h1">توقع سعر شقتك في بنغالورو خلال ثواني</h1>
+      <p class="muted" style="font-size:1.05rem; max-width:520px;" data-i18n="home.sub">
+        موديل Machine Learning اتدرب على أكتر من 13 ألف عملية بيع فعلية في بنغالورو،
+        بيدّيك تقدير فوري للسعر بناءً على المساحة وعدد الغرف والحمامات والمنطقة.
+      </p>
+      <div class="hero-actions">
+        <a href="/estimate" class="btn btn-primary" data-i18n="home.btn_primary">ابدأ التقدير ↗</a>
+        <a href="/about" class="btn btn-ghost" data-i18n="home.btn_ghost">إزاي الموديل بيشتغل؟</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <img src="/assets/img/hero-house.jpg" alt="Modern house illustration">
+      <span class="hero-price-badge badge-top">₹ 62.6L</span>
+      <span class="hero-price-badge badge-bottom">₹ 91.2L</span>
+    </div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="home.why.eyebrow">ليه تستخدمه</span>
+      <h2 data-i18n="home.why.h2">تقدير دقيق، مش تخمين</h2>
+      <p class="muted" data-i18n="home.why.sub">أداة بسيطة مبنية على بيانات سوق حقيقية بدل الاعتماد على حدس أو مقارنات عشوائية.</p>
+    </div>
+    <div class="card-grid-3">
+      <div class="feature-card reveal" data-stagger="1">
+        <div class="feature-icon">📊</div>
+        <h3 data-i18n="home.feat1.title">مبني على بيانات حقيقية</h3>
+        <p class="muted" data-i18n="home.feat1.desc">الموديل اتدرب على أكتر من 13,320 عملية بيع فعلية عبر أكتر من 240 منطقة في بنغالورو.</p>
+      </div>
+      <div class="feature-card reveal" data-stagger="2">
+        <div class="feature-icon">⚡</div>
+        <h3 data-i18n="home.feat2.title">نتيجة فورية</h3>
+        <p class="muted" data-i18n="home.feat2.desc">دخّل تفاصيل الشقة واستنى تقدير السعر خلال ثواني، من غير تسجيل أو خطوات معقدة.</p>
+      </div>
+      <div class="feature-card reveal" data-stagger="3">
+        <div class="feature-icon">🔍</div>
+        <h3 data-i18n="home.feat3.title">شفاف وواضح</h3>
+        <p class="muted" data-i18n="home.feat3.desc">الموديل والمنهجية موضحين بالكامل في صفحة "عن المشروع"، من غير أرقام مبالغ فيها.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="home.how.eyebrow">إزاي تستخدمه</span>
+      <h2 data-i18n="home.how.h2">ثلاث خطوات بسيطة</h2>
+    </div>
+    <div class="steps-row">
+      <div class="step-block reveal" data-stagger="1">
+        <div class="step-circle">1</div>
+        <div class="step-card">
+          <h3 data-i18n="home.step1.title">دخّل التفاصيل</h3>
+          <p class="muted" style="margin:0;" data-i18n="home.step1.desc">المساحة، عدد الغرف، الحمامات، والمنطقة.</p>
+        </div>
+      </div>
+      <div class="step-block reveal" data-stagger="2">
+        <div class="step-circle">2</div>
+        <div class="step-card">
+          <h3 data-i18n="home.step2.title">الموديل بيحسب</h3>
+          <p class="muted" style="margin:0;" data-i18n="home.step2.desc">Linear Regression بيقارن بيانات المنطقة والمساحة.</p>
+        </div>
+      </div>
+      <div class="step-block reveal" data-stagger="3">
+        <div class="step-circle">3</div>
+        <div class="step-card">
+          <h3 data-i18n="home.step3.title">تاخد التقدير</h3>
+          <p class="muted" style="margin:0;" data-i18n="home.step3.desc">السعر الكامل + السعر لكل قدم مربع فورًا.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="cta-banner reveal">
+      <h2 data-i18n="home.cta.h2">جاهز تعرف سعر شقتك؟</h2>
+      <p data-i18n="home.cta.p">دخّل تفاصيل الشقة وهات تقدير السعر خلال ثواني، مجانًا وبدون تسجيل.</p>
+      <a href="/estimate" class="btn btn-ghost" data-i18n="home.cta.btn">قدّر سعر شقتي</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="/" class="brand" style="display:inline-block; margin-bottom:14px;">House Price Predictor</a>
+        <p class="muted" style="font-size:0.9rem; max-width:280px;" data-i18n="footer.tagline">
+          أداة تعليمية لتقدير أسعار الشقق في بنغالورو باستخدام Machine Learning، مبنية على بيانات سوق حقيقية.
+        </p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.links_title">روابط سريعة</h4>
+        <ul>
+          <li><a href="/" data-i18n="nav.home">الرئيسية</a></li>
+          <li><a href="/estimate" data-i18n="nav.predict">قدّر السعر</a></li>
+          <li><a href="/about" data-i18n="nav.about">عن المشروع</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.data_title">عن الداتا</h4>
+        <ul>
+          <li><span class="muted">Bengaluru House Price Dataset</span></li>
+          <li><span class="muted" data-i18n="footer.data_count">13,320 عملية بيع</span></li>
+          <li><span class="muted" data-i18n="footer.data_locations">240+ منطقة</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom" data-i18n="footer.bottom">
+      © 2026 House Price Predictor — أداة تقديرية تعليمية، مش بديل عن تقييم عقاري رسمي.
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/js/scroll-reveal.js"></script>
+</body>
+</html>

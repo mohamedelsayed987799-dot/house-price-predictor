@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عن المشروع — House Price Predictor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script src="/assets/js/theme.js"></script>
+<script src="/assets/js/i18n.js"></script>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container">
+    <a href="/" class="brand">House Price Predictor</a>
+    <ul class="nav-links">
+      <li><a href="/" data-i18n="nav.home">الرئيسية</a></li>
+      <li><a href="/estimate" data-i18n="nav.predict">قدّر السعر</a></li>
+      <li><a href="/about" class="active" data-i18n="nav.about">عن المشروع</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="lang-btn" id="lang-toggle-btn" type="button" aria-label="Switch language">EN</button>
+      <button class="icon-btn" id="theme-toggle-btn" type="button" aria-label="Toggle dark mode">🌙</button>
+      <a href="/estimate" class="btn btn-primary" data-i18n="nav.cta">ابدأ التقدير</a>
+    </div>
+  </div>
+</nav>
+
+<section class="section">
+  <div class="container">
+
+    <div class="about-hero reveal">
+      <span class="eyebrow" data-i18n="about.eyebrow">بنية النظام</span>
+      <h2 data-i18n="about.h2">عن المشروع</h2>
+      <p class="muted" data-i18n="about.sub">أداة تقدير أسعار عقارات مبنية على موديل Machine Learning بسيط وواضح، من غير أي تعقيد أو مبالغة.</p>
+    </div>
+
+    <div class="strategy-grid">
+      <div class="strategy-card reveal" data-stagger="1">
+        <h3 data-i18n="about.strategy.title">منهجية الموديل</h3>
+        <p class="muted" data-i18n="about.strategy.p">
+          الموديل عبارة عن <strong>Linear Regression</strong> اتدرب على بيانات بيع شقق حقيقية في بنغالورو.
+          كل منطقة (Location) بيتم تمثيلها كعمود منفصل عن طريق One-Hot Encoding، وبالتالي الموديل بيتعلم
+          "إضافة" أو "خصم" سعري خاص بكل منطقة، فوق تأثير المساحة وعدد الحمامات والغرف.
+        </p>
+        <div class="tag-row">
+          <span class="tag-chip" data-i18n="about.tag1">📐 Linear Regression</span>
+          <span class="tag-chip" data-i18n="about.tag2">📍 240+ منطقة</span>
+          <span class="tag-chip" data-i18n="about.tag3">🗂️ 13,320 عملية بيع</span>
+        </div>
+      </div>
+      <div class="strategy-visual reveal" data-stagger="2">
+        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#2E45E0" stroke-width="1.4" opacity="0.55">
+            <line x1="40" y1="40" x2="100" y2="90"/>
+            <line x1="100" y1="90" x2="160" y2="50"/>
+            <line x1="100" y1="90" x2="60" y2="150"/>
+            <line x1="100" y1="90" x2="150" y2="150"/>
+            <line x1="40" y1="40" x2="60" y2="150"/>
+            <line x1="160" y1="50" x2="150" y2="150"/>
+          </g>
+          <circle cx="40" cy="40" r="7" fill="#2E45E0"/>
+          <circle cx="160" cy="50" r="7" fill="#2E45E0"/>
+          <circle cx="100" cy="90" r="10" fill="#14162B"/>
+          <circle cx="60" cy="150" r="7" fill="#2E45E0"/>
+          <circle cx="150" cy="150" r="7" fill="#2E45E0"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="about.tech.eyebrow">Technology Stack</span>
+      <h2 data-i18n="about.tech.h2">الأدوات المستخدمة فعليًا</h2>
+    </div>
+    <div class="tech-grid">
+      <div class="tech-item reveal" data-stagger="1"><div class="tech-icon">PY</div><span>Python</span></div>
+      <div class="tech-item reveal" data-stagger="2"><div class="tech-icon">SK</div><span>Scikit-learn</span></div>
+      <div class="tech-item reveal" data-stagger="3"><div class="tech-icon">FA</div><span>FastAPI</span></div>
+      <div class="tech-item reveal" data-stagger="4"><div class="tech-icon">H5</div><span>HTML5</span></div>
+      <div class="tech-item reveal" data-stagger="5"><div class="tech-icon">C3</div><span>CSS3</span></div>
+      <div class="tech-item reveal"><div class="tech-icon">JS</div><span>JavaScript</span></div>
+    </div>
+
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="about.pipeline.eyebrow">Pipeline Flow</span>
+      <h2 data-i18n="about.pipeline.h2">من البيانات للموقع</h2>
+    </div>
+    <div class="pipeline-row reveal">
+      <div class="pipeline-step">
+        <div class="pipeline-circle">🗄️</div>
+        <span data-i18n="about.pipeline.step1">الداتا سيت</span>
+      </div>
+      <div class="pipeline-line"></div>
+      <div class="pipeline-step">
+        <div class="pipeline-circle">🧹</div>
+        <span data-i18n="about.pipeline.step2">تنظيف البيانات</span>
+      </div>
+      <div class="pipeline-line"></div>
+      <div class="pipeline-step">
+        <div class="pipeline-circle">🎯</div>
+        <span data-i18n="about.pipeline.step3">تدريب الموديل</span>
+      </div>
+      <div class="pipeline-line"></div>
+      <div class="pipeline-step">
+        <div class="pipeline-circle">🔌</div>
+        <span data-i18n="about.pipeline.step4">API</span>
+      </div>
+      <div class="pipeline-line"></div>
+      <div class="pipeline-step">
+        <div class="pipeline-circle">🌐</div>
+        <span data-i18n="about.pipeline.step5">الموقع</span>
+      </div>
+    </div>
+
+    <div class="dev-card reveal">
+      <div class="dev-avatar">
+        <img src="/assets/img/avatar.png" alt="Mohamed Elsayed Abdelali">
+      </div>
+      <div>
+        <h3 style="margin-bottom:6px;" data-i18n="about.dev.title">صاحب المشروع</h3>
+        <p style="margin-bottom:2px; font-weight:600;" data-i18n="about.dev.name">محمد السيد عبدالعالي</p>
+        <p class="muted" style="margin-bottom:0;" data-i18n="about.dev.bio">
+          طالب في الكلية التكنولوجية بالفيوم، قسم تكنولوجيا المعلومات، تخصص هندسة البرمجيات (Software).
+        </p>
+      </div>
+    </div>
+
+    <p class="muted reveal" style="max-width:680px; margin:48px auto 0; text-align:center; font-size:0.88rem;" data-i18n="about.warning">
+      ⚠️ التقدير ده مبني بالكامل على بيانات تاريخية وموديل إحصائي بسيط، وبالتالي مش بيعكس عوامل زي حالة العقار
+      الفعلية أو الطابق أو تغيرات السوق الحديثة. استخدمه كنقطة بداية للمقارنة، مش كتقييم عقاري نهائي أو رسمي.
+    </p>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom" data-i18n="footer.bottom">
+      © 2026 House Price Predictor — أداة تقديرية تعليمية، مش بديل عن تقييم عقاري رسمي.
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/js/scroll-reveal.js"></script>
+</body>
+</html>
